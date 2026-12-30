@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/DEVELOPMENT_LOG.md",
+                "file": "docs/TECHNICAL_SPEC.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "DEVELOPMENT_LOG"
+              "title": "TECHNICAL_SPEC"
             }
           }
         ]
@@ -83,7 +83,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "docs/DEVELOPMENT_LOG.md",
+                "file": "docs/TECHNICAL_SPEC.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -166,8 +166,8 @@
   },
   "active": "d96f3a91d326a1e4",
   "lastOpenFiles": [
-    "docs/TECHNICAL_SPEC.md",
     "docs/DEVELOPMENT_LOG.md",
+    "docs/TECHNICAL_SPEC.md",
     "qfa2s1cs.cah~",
     "p2z1nnso.bxn~",
     "яСлужебное/📌Справочник по иконкам.md",
