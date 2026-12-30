@@ -1,0 +1,22 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "{A6DF41C0-472D-4BAE-B434-A1B4CA7187CF}",
+	"Category": "",
+	"Description": "",
+	"Modules": [
+		{
+			"Name": "Merrymade",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "ModelingToolsEditorMode",
+			"Enabled": true,
+			"TargetAllowList": [
+				"Editor"
+			]
+		}
+	]
+}
