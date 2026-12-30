@@ -17,6 +17,9 @@ Plugins/**/Intermediate/
 *.VC.db
 *.VC.opendb
 
+# obsidian
+.obsidian/
+
 # Other IDE
 .idea/
 .vscode/
