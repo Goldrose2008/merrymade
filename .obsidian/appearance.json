@@ -1,3 +1,16 @@
 {
-  "showRibbon": false
+  "accentColor": "#324ab2",
+  "cssTheme": "",
+  "theme": "moonstone",
+  "enabledCssSnippets": [
+    "HTMLblocks",
+    "Callouts",
+    "Style",
+    "dashboard"
+  ],
+  "baseFontSize": 15,
+  "showViewHeader": true,
+  "nativeMenus": false,
+  "translucency": false,
+  "showRibbon": true
 }

@@ -1,1 +1,24 @@
-{}
+{
+  "showUnsupportedFiles": true,
+  "attachmentFolderPath": "files",
+  "newFileLocation": "root",
+  "newFileFolderPath": "Все заметки",
+  "alwaysUpdateLinks": true,
+  "livePreview": true,
+  "readableLineLength": false,
+  "defaultViewMode": "preview",
+  "focusNewTab": true,
+  "foldIndent": false,
+  "showInlineTitle": true,
+  "userIgnoreFilters": [
+    "files/"
+  ],
+  "promptDelete": false,
+  "pdfExportSettings": {
+    "includeName": true,
+    "pageSize": "A4",
+    "landscape": false,
+    "margin": "0",
+    "downscalePercent": 100
+  }
+}
