@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Без названия.md",
+                "file": "docs/DEVELOPMENT_LOG.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Без названия"
+              "title": "DEVELOPMENT_LOG"
             }
           }
         ]
@@ -102,7 +102,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Без названия.md",
+                "file": "docs/DEVELOPMENT_LOG.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -121,7 +121,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Без названия.md",
+                "file": "docs/DEVELOPMENT_LOG.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -164,7 +164,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Без названия.md",
+                "file": "docs/DEVELOPMENT_LOG.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -193,6 +193,10 @@
   },
   "active": "fc91dce300b69f63",
   "lastOpenFiles": [
+    "docs/TECHNICAL_SPEC.md",
+    "docs/STORY.md",
+    "docs/DEVELOPMENT_LOG.md",
+    "docs",
     "Saved/Logs/Git-Temp1F6EB4CB40A7C8530F562791673FC41C.txt",
     "Intermediate/CachedAssetRegistry/CachedAssetRegistry_0_33D888CF416C02D80CBACF89F435D629.bin",
     "Intermediate/CachedAssetRegistry/CachedAssetRegistry_0_33D888CF416C02D80CBACF89F435D629.bin.tmp",
@@ -201,9 +205,6 @@
     "Saved/Logs/AutoSDKInfo-backup-2026.12.30-10.31.52.json",
     "Saved/Logs/AutoSDKInfo-backup-2026.12.30-10.31.52.txt",
     "Saved/Config/CrashReportClient/UECC-Windows-A908D2E643B153DE81E650A5D866DEC0/CrashReportClient.ini",
-    "Saved/Config/CrashReportClient/UECC-Windows-A908D2E643B153DE81E650A5D866DEC0",
-    "Saved/Logs/Merrymade-backup-2026.12.30-11.05.47.log",
-    "Intermediate/Build/Win64/x64/UnrealEditor/Development/DependencyCache.bin",
-    "Без названия.md"
+    "Saved/Config/CrashReportClient/UECC-Windows-A908D2E643B153DE81E650A5D866DEC0"
   ]
 }
